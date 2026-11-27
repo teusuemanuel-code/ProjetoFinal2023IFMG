@@ -45,7 +45,7 @@ projetofinal/Projetofina/src/main/java
 
 1. Clone o repositório:
    ```
-   git clone https://github.com/heitoralves352-hub/projetofinal---loja-de-roupas.git
+   git clone https://github.com/teusuemanuel-code/ProjetoFinal2023IFMG.git
    ```
 2. No MySQL, execute o script `banco/projeto_final.sql` para criar o banco e as tabelas.
 3. Se o seu MySQL tiver usuário ou senha diferentes de `root` / sem senha, ajuste o arquivo `Dao/FabricaConexao.java`.
