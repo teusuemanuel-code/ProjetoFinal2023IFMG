@@ -51,6 +51,9 @@ projetofinal/Projetofina/src/main/java
 3. Se o seu MySQL tiver usuário ou senha diferentes de `root` / sem senha, ajuste o arquivo `Dao/FabricaConexao.java`.
 4. Abra o projeto no VS Code e execute o arquivo `Visao/Vprincipal.java`.
 
-## 👤 Autor
+## 👥 Autores
 
-Desenvolvido por **[Heitor Barros Alves]**.
+Projeto desenvolvido em grupo por:
+
+- **Heitor Barros Alves**
+- **Matheus Emanuel** ([@teusuemanuel-code](https://github.com/teusuemanuel-code))
